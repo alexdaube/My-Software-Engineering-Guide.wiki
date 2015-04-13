@@ -1,4 +1,4 @@
-**<h6 style="text-color:orange">Tests</h6>**
+<h6>Tests</h6>
 <ul>
 <li><a href="">Overview</a></li>
 <li><a href="">TDD</a></li>
@@ -57,8 +57,6 @@
 <li><a href="">OCP</a></li>
 </ul>
 
-</ul>
-
 <h6>Oriented Object Achitecture</h6>
 <ul>
 <li><a href="">Overview</a></li>
@@ -75,6 +73,4 @@
 <li><a href="">DIP</a></li>
 <li><a href="">SRP</a></li>
 <li><a href="">OCP</a></li>
-</ul>
-
 </ul>
