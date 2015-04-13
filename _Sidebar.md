@@ -41,7 +41,7 @@
 <h6>Algorithms</h6>
 <ul>
 <li><a href="">Overview</a></li>
-<ul>
+</ul>
 
 <ul>
 <h6>Shortest Path</h6>
