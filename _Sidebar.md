@@ -57,16 +57,16 @@
 <li><a href="">OCP</a></li>
 </ul>
 
-<h6>Oriented Object Achitecture</h6>
+<h6>Software Engineering Processes</h6>
 <ul>
 <li><a href="">Overview</a></li>
 
-<h6>Solid Principles</h6>
+<h6>Structured</h6>
 <li><a href="">DIP</a></li>
 <li><a href="">SRP</a></li>
 <li><a href="">OCP</a></li>
 
-<h6>Deign Patterns</h6>
+<h6>Agile</h6>
 <li><a href="">DIP</a></li>
 <li><a href="">SRP</a></li>
 <li><a href="">OCP</a></li>
