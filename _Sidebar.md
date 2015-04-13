@@ -57,7 +57,9 @@
 <li><a href="">OCP</a></li>
 </ul>
 
+</br>
 <h6>Oriented Object Achitecture</h6>
+</br>
 <ul>
 <li><a href="">Overview</a></li>
 
@@ -74,3 +76,4 @@
 <li><a href="">SRP</a></li>
 <li><a href="">OCP</a></li>
 </ul>
+</br>
