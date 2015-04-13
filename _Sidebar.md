@@ -1,1 +1,4 @@
-<ul><li>tits</li><li>More</li></ul>
+<ul style="list-style-type:none;">
+<li>tits</li>
+<li>More</li>
+</ul>
