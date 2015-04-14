@@ -32,7 +32,7 @@
 
 <ul>
 <h6>Data Structures</h6>
-<li><a href="">Graphs</a></li>
+<li><a href="https://github.com/alexdaube/My-Software-Engineering-Guide/wiki/Graphs">Graphs</a></li>
 <li><a href="">DIP</a></li>
 <li><a href="">SRP</a></li>
 <li><a href="">OCP</a></li>
