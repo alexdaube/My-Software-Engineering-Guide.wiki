@@ -26,3 +26,5 @@ _This is used to find the shortest path value between the arcs of a directed and
     return NEW_VALUED_MATRIX
 ```
 
+
+![Youtube-floyd-warshall](https://www.youtube.com/watch?v=Qdt5WJVkPbY)
