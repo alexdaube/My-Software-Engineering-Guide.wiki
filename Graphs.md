@@ -5,7 +5,7 @@ _Graphs are usually used to find the shortest path to something. Ex: AI, Roads, 
 **Generalities**
 * Graphs can be **Directed**(oriented) or Not
 
-![Directed-graph](https://raw.githubusercontent.com/alexdaube/My-Software-Engineering-Guide/master/Data-Structures/img/oriented-acyclic-graph.png)![Non-Oriented](https://raw.githubusercontent.com/alexdaube/My-Software-Engineering-Guide/master/Data-Structures/img/non-oriented-graph.png)
+![Directed-Undirected](https://raw.githubusercontent.com/alexdaube/My-Software-Engineering-Guide/master/Data-Structures/img/Undirected-Directed-Graph.png)
 
 * **Path length** ==> length of arcs + weight_of_each(if_present) from one node to another
 
@@ -31,13 +31,16 @@ _Graphs are usually used to find the shortest path to something. Ex: AI, Roads, 
 * **Degree** of _exit arity_ => Number of arcs that leaves the Node
 * **Degree** of _entrance arity_ => Number of arcs that comes in the Node
 
-* **Source** => Node with Entance Arity of 0, i.e. no arc arrives to this Node (**Node in Red**)
+* **Source** => Node with Entance Arity of 0, i.e. no arc arrives to this Node (**Red Node**)
 
 ![Pit-Source-Node](https://github.com/alexdaube/My-Software-Engineering-Guide/blob/master/Data-Structures/img/pit_soucre_graph.png)
-* **Pit** => Node with Exit Arity of 0, i.e. no arc leaves this Node (**Node in Blue**)
+* **Pit** => Node with Exit Arity of 0, i.e. no arc leaves this Node (**Blue Node**)
 
 **Non Oriented Graphs**
 * Arcs have a symmetric relation 1 goes to 5, 5 goes to 1...  
 * Degree of a Node => Number of arcs touching it
+* **Connected** => Path between any distinct node
+
+![undirected-connected-graph](https://raw.githubusercontent.com/alexdaube/My-Software-Engineering-Guide/master/Data-Structures/img/connected-undirected-graph.gif)
 
 2 ways of representing graphs programatically. In a matrix of adjacent nodes, or a dynamically linked list of successors.
