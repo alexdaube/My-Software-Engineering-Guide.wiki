@@ -4,7 +4,7 @@ _This is used to find the shortest path value between the arcs of a directed and
 * ***Complexity*** => Θ(n3)
 
 ```
-    //Copy of the valued matrix
+   //Copy of the valued matrix
    NEW_VALUED_MATRIX = INITIAL_VALUED_MATRIX
    
     //In the copy. Loop through all the mediatory nodes
