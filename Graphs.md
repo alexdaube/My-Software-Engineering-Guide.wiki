@@ -2,7 +2,7 @@
 
 _Graphs are usually used to find the shortest path to something. Ex: AI, Roads, Game Engines..._
 
-**Generalities**
+### **Generalities**
 * Graphs can be **Directed**(oriented) or Not
 
 ![Directed-Undirected](https://raw.githubusercontent.com/alexdaube/My-Software-Engineering-Guide/master/Data-Structures/img/Undirected-Directed-Graph.png)
@@ -36,6 +36,14 @@ _Graphs are usually used to find the shortest path to something. Ex: AI, Roads, 
 ![Pit-Source-Node](https://github.com/alexdaube/My-Software-Engineering-Guide/blob/master/Data-Structures/img/pit_soucre_graph.png)
 * **Pit** => Node with Exit Arity of 0, i.e. no arc leaves this Node (**Blue Node**)
 
+* **Weakly Connected** => If sub-adjacent undirected graph is connected
+
+![weakly-connected](https://raw.githubusercontent.com/alexdaube/My-Software-Engineering-Guide/master/Data-Structures/img/weakly-connected-graph.gif)
+
+* **Strongly Connected** => If there is a path from any Node to another 
+
+![strongly-connected](https://raw.githubusercontent.com/alexdaube/My-Software-Engineering-Guide/master/Data-Structures/img/strongly-connected.svg.png)
+
 **Non Oriented Graphs**
 * Arcs have a symmetric relation 1 goes to 5, 5 goes to 1...  
 * Degree of a Node => Number of arcs touching it
@@ -44,4 +52,12 @@ _Graphs are usually used to find the shortest path to something. Ex: AI, Roads, 
 ![undirected-connected-graph](https://raw.githubusercontent.com/alexdaube/My-Software-Engineering-Guide/master/Data-Structures/img/connected-undirected-graph.gif)
 _Connected and Undirected Graphs always have a minimum of (number_of_nodes - 1) arcs_
 
+* **Not Connected**(Unconnected) => Composed of many connected sub-graphs
+
+![undirected-unconnected-graph](https://raw.githubusercontent.com/alexdaube/My-Software-Engineering-Guide/master/Data-Structures/img/unconnected-undirected-graph.png)
+
 2 ways of representing graphs programatically. In a matrix of adjacent nodes, or a dynamically linked list of successors.
+
+### **Trees**
+
+* Directed, acyclic, 
