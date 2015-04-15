@@ -60,4 +60,27 @@ _Connected and Undirected Graphs always have a minimum of (number_of_nodes - 1) 
 
 ### **Trees**
 
-* Directed, acyclic, 
+* Directed, Acyclic, Weakly Connected
+* 1 Source Node(__Root__) => Entrance Arity Degree of 0
+* Multiple Pit Nodes(__Leafs__) => Entrance Arity Degree of 1
+* There is a Path from Root to any Node
+
+![tree-graph](https://raw.githubusercontent.com/alexdaube/My-Software-Engineering-Guide/master/Data-Structures/img/tree_graph.png)
+
+### **Implementation**
+
+![list-matrix-adjency](https://raw.githubusercontent.com/alexdaube/My-Software-Engineering-Guide/master/Data-Structures/img/graph-adjency-list-matrix.png)
+
+1. **Adjacency matrix** => Matrix representing arcs between nodes. 1 or another non null weight is assigned where there is an arc, 0 or a null value is assigned otherwise
+  * **Column Sums** => Entrance Arity of a Node
+  * **Row Sums** => Exit Arity of a Node
+  * **Valued Matrix** => 0 if i = j. Any value if i to j is an direct Arc. Infinity or large number otherwise
+  * **Complexity** => Θ(n2)
+
+2. **Adjacency List**(__Successors__) => List of nodes. Each node has a list of successors -- Θ(n+m)
+  * **Complexity** => Θ(n+m)
+
+3. **Utility Cases** => Let's suppose: n = number_of_nodes m = number_of_arcs
+  * **Density Directed Graph** => m/n^2
+  * **Density Undirected Graph** =>  m / (n(n-1)/2)
+  * **Should** use successor list only if m << n^2. Graph with **low** density.
