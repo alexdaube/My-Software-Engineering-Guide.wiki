@@ -1,6 +1,6 @@
 # GRAPHS
 
-Graphs are usually used to find the shortest path to something.
+_Graphs are usually used to find the shortest path to something. Ex: AI, Roads, Game Engines..._
 
 **Generalities**
 * Graphs can be **Directed**(oriented) or Not
@@ -23,13 +23,18 @@ Graphs are usually used to find the shortest path to something.
 
 ![Directed-graph](https://raw.githubusercontent.com/alexdaube/My-Software-Engineering-Guide/master/Data-Structures/img/oriented-acyclic-graph.png)
 
+* **Weighted** => Graph that each arc has specific value. Can be anything(ex: bool, int, string...)
+
+![weighted-graph](https://raw.githubusercontent.com/alexdaube/My-Software-Engineering-Guide/master/Data-Structures/img/weighted-directed-graph.png)
+
 **Oriented Graphs**
-* Degree of exit arity => Number of arcs that leaves the Node
-* Degree of entrance arity => Number of arcs that comes in the Node
-* **Source** => Node with Entance Arity of 0, i.e. no arc arrives to this Node
+* **Degree** of _exit arity_ => Number of arcs that leaves the Node
+* **Degree** of _entrance arity_ => Number of arcs that comes in the Node
+
+* **Source** => Node with Entance Arity of 0, i.e. no arc arrives to this Node (**Node in Red**)
+
 ![Pit-Source-Node](https://github.com/alexdaube/My-Software-Engineering-Guide/blob/master/Data-Structures/img/pit_soucre_graph.png)
-* **Source** => Node with Entance Arity of 0, i.e. no arc arrives to this Node
-* **Pit** => Node with Exit Arity of 0, i.e. no arc leaves this Node
+* **Pit** => Node with Exit Arity of 0, i.e. no arc leaves this Node (**Node in Blue**)
 
 **Non Oriented Graphs**
 * Arcs have a symmetric relation 1 goes to 5, 5 goes to 1...  
