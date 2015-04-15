@@ -3,19 +3,25 @@
 Graphs are usually used to find the shortest path to something.
 
 **Generalities**
-* Graphs can be oriented or Not
+* Graphs can be **Directed**(oriented) or Not
+
+![Directed-graph](https://raw.githubusercontent.com/alexdaube/My-Software-Engineering-Guide/master/Data-Structures/img/oriented-acyclic-graph.png)![Non-Oriented](https://raw.githubusercontent.com/alexdaube/My-Software-Engineering-Guide/master/Data-Structures/img/non-oriented-graph.png)
 
 * **Path length** ==> length of arcs + weight_of_each(if_present) from one node to another
 
-![Path Length](https://www.enseignement.polytechnique.fr/informatique/INF431/X11-2012-2013/TD/TD8/td_8/images/grapheVille.png)
+![Path Length](https://raw.githubusercontent.com/alexdaube/My-Software-Engineering-Guide/master/Data-Structures/img/shortest_path.png)
 
 * **Cycle** => Origine = Destination and each node has been visited
 
-![Graph Cycles](http://1.bp.blogspot.com/-vynFrk5TmFY/U5nUMhAbwCI/AAAAAAAABFA/aIlXAY-kY-I/s1600/cycle_graph.png)
+![Graph Cycles](https://raw.githubusercontent.com/alexdaube/My-Software-Engineering-Guide/master/Data-Structures/img/cycle_graph.png)
 
 * **Loop** => Cycle of length 1, on itself 
 
-![Graph Loop Cycle](http://upload.wikimedia.org/wikipedia/commons/thumb/e/e2/Graph_single_node.svg/150px-Graph_single_node.svg.png)
+![Graph Loop Cycle](https://raw.githubusercontent.com/alexdaube/My-Software-Engineering-Guide/master/Data-Structures/img/node_loop_cycle.svg.png)
+
+* **Acyclic** => Graph with no cycles
+
+![Directed-graph](https://raw.githubusercontent.com/alexdaube/My-Software-Engineering-Guide/master/Data-Structures/img/oriented-acyclic-graph.png)
 
 **Oriented Graphs**
 * Degree of exit arity => Number of arcs that leaves the Node
