@@ -84,3 +84,4 @@ _Connected and Undirected Graphs always have a minimum of (number_of_nodes - 1) 
   * **Density Directed Graph** => m/n^2
   * **Density Undirected Graph** =>  m / (n(n-1)/2)
   * **Should** use successor list only if m << n^2. Graph with **low** density.
+
