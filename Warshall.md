@@ -27,7 +27,7 @@ _To construct transitive closure on a graph more efficiently_
                     if(NEW_ARC_LIST[SOURCE_NODE,INTERMEDIARY_NODE].isPresent() 
                         and NEW_ARC_LIST[INTERMEDIARY_NODE, DESTINATION_NODE].isPresent())
                         
-                        NEW_ARC_LIST.append( min( (SOURCE_NODE, DESTINATION_NODE),
+                        NEW_ARC_LIST.append((SOURCE_NODE, DESTINATION_NODE) or
                             (SOURCE_NODE,INTERMEDIARY_NODE) + (INTERMEDIARY_NODE,DESTINATION_NODE) ) )
     
     return NEW_ARC_LIST
