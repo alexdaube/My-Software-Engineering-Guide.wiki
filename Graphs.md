@@ -75,6 +75,7 @@ _Connected and Undirected Graphs always have a minimum of (number_of_nodes - 1) 
   * **Column Sums** => Entrance Arity of a Node
   * **Row Sums** => Exit Arity of a Node
   * **Valued Matrix** => 0 if i = j. Any value if i to j is an direct Arc. Infinity or large number otherwise
+  * **Application** A matrix B. Path of length 2(a to b to c) is B^2. Path of length 3(a to b to c to d) is B^3...
   * **Complexity** => Θ(n2)
 
 2. **Adjacency List**(__Successors__) => List of nodes. Each node has a list of successors -- Θ(n+m)
