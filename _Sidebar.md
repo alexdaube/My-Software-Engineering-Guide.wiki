@@ -47,7 +47,8 @@
 <h6>Graphs</h6>
 <ul>
 <h6>Transitive closure</h6>
-<li><a href="">Warshall</a></li>
+<li><a href="https://github.com/alexdaube/My-Software-Engineering-Guide/wiki/Transitive-Closure">Overview</a></li>
+<li><a href="https://github.com/alexdaube/My-Software-Engineering-Guide/wiki/Transitive-Closure">Warshall</a></li>
 </ul>
 <ul>
 <h6>Finding Shortest Paths</h6>
