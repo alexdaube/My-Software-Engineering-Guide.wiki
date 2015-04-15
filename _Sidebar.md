@@ -52,7 +52,8 @@
 </ul>
 <ul>
 <h6>Finding Shortest Paths</h6>
-<li><a href="">Floyd</a></li>
+<li><a href="https://github.com/alexdaube/My-Software-Engineering-Guide/wiki/Floyd">Floyd</a></li>
+<li><a href="https://github.com/alexdaube/My-Software-Engineering-Guide/wiki/Floyd-Modified">Floyd Modified</a></li>
 <li><a href="">Dijkstra</a></li>
 <li><a href="">Bellman-Ford</a></li>
 </ul>
