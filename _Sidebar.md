@@ -44,12 +44,18 @@
 </ul>
 
 <ul>
-<h6>Shortest Path</h6>
-<li><a href="">Djikstra</a></li>
-<li><a href="">SRP</a></li>
-<li><a href="">OCP</a></li>
+<h6>Graphs</h6>
+<ul>
+<h6>Transitive closure</h6>
+<li><a href="">Warshall</a></li>
 </ul>
-
+<ul>
+<h6>Finding Shortest Paths</h6>
+<li><a href="">Floyd</a></li>
+<li><a href="">Dijkstra</a></li>
+<li><a href="">Bellman-Ford</a></li>
+</ul>
+</ul>
 <ul>
 <h6>Other</h6>
 <li><a href="">DIP</a></li>
