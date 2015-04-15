@@ -39,8 +39,9 @@ _Graphs are usually used to find the shortest path to something. Ex: AI, Roads, 
 **Non Oriented Graphs**
 * Arcs have a symmetric relation 1 goes to 5, 5 goes to 1...  
 * Degree of a Node => Number of arcs touching it
-* **Connected** => Path between any distinct node
+* **Connected** => Path between any distinct node. An Isolated Node is always Connected.  
 
 ![undirected-connected-graph](https://raw.githubusercontent.com/alexdaube/My-Software-Engineering-Guide/master/Data-Structures/img/connected-undirected-graph.gif)
+_Connected and Undirected Graphs always have a minimum of (number_of_nodes - 1) arcs_
 
 2 ways of representing graphs programatically. In a matrix of adjacent nodes, or a dynamically linked list of successors.
