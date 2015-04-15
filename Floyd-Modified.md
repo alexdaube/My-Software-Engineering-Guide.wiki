@@ -8,8 +8,8 @@ _This is just like the Floyd-Warshall algorithm, but with a twist that enables u
 * **Condition 2** => predecessor_source_destination = nil if is equals to infinity or source = destination 
 
 ### For intermediary node greater than 0 
-* ***Condition 1** => If source to destination go through intermediary_node, then the predecessor_source_destination equal predecessor_intermediary_destination
-* ***Condition 2** => else the path does not go through intermediary_node
+* **Condition 1** => If source to destination go through intermediary_node, then the predecessor_source_destination equal predecessor_intermediary_destination
+* **Condition 2** => else the path does not go through intermediary_node
 
 ```
    // Loop through each pair of nodes
