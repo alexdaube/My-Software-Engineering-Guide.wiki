@@ -1,6 +1,8 @@
 # Topological sorting Algorithm
 _To sort a graph in topologic order. Graph must be acyclic(without cycle)_
 
+* **Complexity** => O(n+m)
+
 ```
 // Table with the indegree of each node
 INDEGREE_LIST
