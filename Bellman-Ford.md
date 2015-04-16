@@ -49,4 +49,12 @@ for arc in GRAPH.arcs
 
 ![topologic-acyclic](https://raw.githubusercontent.com/alexdaube/My-Software-Engineering-Guide/master/Data-Structures/img/acyclic_topologic.png)
 
-* **Reduce Relaxation** => This enables us to eliminate us to relax the same arc multiple time.
+* **Reduce Relaxation** => This allows us to not have to relax the same arc multiple times.
+* **Complexity** => Worst case O(n2)
+
+1. Identify all nodes with entrance arity degree of 0
+2. Puts these nodes at the beginning of the table(list)
+3. Get rid of the exit arc of these nodes from the table
+4. Start over again with the new graph
+5. **_OPTIMISATION TRICK_** =>  Only visit adjacent node from removed nodes
+[See this page](https://github.com/alexdaube/My-Software-Engineering-Guide/wiki/Topological-sorting)
