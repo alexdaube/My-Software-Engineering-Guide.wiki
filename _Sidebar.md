@@ -56,6 +56,7 @@
 <li><a href="https://github.com/alexdaube/My-Software-Engineering-Guide/wiki/Floyd-Modified">Floyd Modified</a></li>
 <li><a href="https://github.com/alexdaube/My-Software-Engineering-Guide/wiki/Dijkstra">Dijkstra</a></li>
 <li><a href="https://github.com/alexdaube/My-Software-Engineering-Guide/wiki/Bellman-Ford">Bellman-Ford</a></li>
+<li><a href="https://github.com/alexdaube/My-Software-Engineering-Guide/wiki/Topological-sorting">Topological Sorting</a></li>
 </ul>
 </ul>
 <ul>
