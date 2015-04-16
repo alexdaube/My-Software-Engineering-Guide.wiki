@@ -31,7 +31,7 @@ for NODES_QUEUE.times
     // Loop through all nodes adjacent to current_node in queue
     for adjacent_node in NODES_QUEUE.adjacentTo(current_node)
 
-        // Calculate the new value of the node
+        // Calculate temporary value of the node
         temp = current_node.cost + arc(current_node, adjacent_node).weight
 
         // If new value is less than the one before on the adjacent node
