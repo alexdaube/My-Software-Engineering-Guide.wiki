@@ -7,7 +7,7 @@ _Execution time will be more costly than Dijkstra, but this algorithm **treats n
 
 ```
 // Initialize each node cost and node predecessor
-foreach node in GRAPH
+foreach node in GRAPH.nodes
     node.cost = INFINITY
     node.predecessor = NIL
 
@@ -58,3 +58,46 @@ for arc in GRAPH.arcs
 4. Start over again with the new graph
 5. **_OPTIMISATION TRICK_** =>  Only visit adjacent node from removed nodes
 [See this page](https://github.com/alexdaube/My-Software-Engineering-Guide/wiki/Topological-sorting)
+
+```
+// Initialize each node cost and node predecessor
+foreach node in GRAPH.nodes
+    node.cost = INFINITY
+    node.predecessor = NIL
+
+// source node has no predecessor...
+SOURCE.predecessor = 0
+
+// Call Topological sorting
+(result, SORTED_INDEDREE_LIST) = topologicalSorting(GRAPH, GRAPH.nodes.indegrees)
+
+// Return false if there is a cycle detected
+if result == FALSE
+
+    return FALSE
+
+// from 1 to to the number of nodes in the graph
+for index in GRAPH.nodes.end
+    
+    // Get the next node in the sorted indegree list
+    current_node = SORTED_INDEDREE_LIST[index]
+    
+    // All the adjacent nodes to the current 0 indegree node
+    for adjacent to current_node
+        
+        // Temporary cost to evaluate
+        temp = current_node.cost + arc(current_node, adjacent).weight
+        
+        // Relaxation
+        if temp < adjacent.cost
+            
+            // Update cost of adjacent node
+            adjacent.cost = temps
+            
+            // Update shortest path predecessor to adjacent
+            adjacent.predecessor = current_node
+
+return TRUE
+```
+
+* **Complexity** => In this state, Bellman-Ford execute in O(n+m)
