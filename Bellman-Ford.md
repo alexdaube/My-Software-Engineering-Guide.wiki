@@ -3,6 +3,8 @@ _Execution time will be more costly than Dijkstra, but this algorithm **treats n
 
 * **Negative length cycles** => Bellman-Ford does a check to make sure it does not happen, which is not the case in Dijkstra implementations
 
+* **Complexity** => O(nm)
+
 ```
 // Initialize each node cost and node predecessor
 foreach node in GRAPH
@@ -41,3 +43,10 @@ for arc in GRAPH.arcs
     // otherwise
     return TRUE          
 ```
+
+### Acyclic Graphs
+* **Topologic Order** => Visiting nodes in topologic order. Ex: c, s, a, b, d 
+
+![topologic-acyclic](https://raw.githubusercontent.com/alexdaube/My-Software-Engineering-Guide/master/Data-Structures/img/acyclic_topologic.png)
+
+* **Reduce Relaxation** => This enables us to eliminate us to relax the same arc multiple time.
