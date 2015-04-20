@@ -21,3 +21,50 @@ _Give a damn and is passionate towards software development. Act like a professi
 * Knows how to collaborate
 * Knows that building a solid team takes hard work
 * Share his knowledge with others
+
+## The Reflective Practitioner
+### Composites of professional knowledge
+* Fundamental knowledge of a discipline
+* Applied science
+* Aptitude on the field
+
+### Reflexion in action
+* Practice within a reflexive process
+* Auto-learning through reflexive analysis
+* Many practices in Agility
+
+### Reflexive Conception
+* Aquire information
+* Find a solution
+* Communicate the work
+* Validate the work
+* **DANGER** => Attachement to initial solution. Searching too much for information is not good. Should be trying to find a solution instead. Fixation and attachment are dangerous.
+* **SOLUTIONS** => Multiple solutions. Creative dialog, ex: refactoring. Mock up.
+
+1. Ask for less information
+2. Start right now
+3. Build fast versions of the solution
+
+### Reflexive Practices  
+_Continuous evaluation of his own practice and his reasoning_
+* To re-examine and re-think during and after doing some work
+* Grows competence and performance in his craft
+
+### Software Engineering Reflexive aspects
+* software systems
+* algorithms
+* good practices of development
+* user-machine interactions
+* ergonomic
+* graphic interface
+* protocols
+* security
+* application's domain
+* Utilisation context
+* Business domain
+* Processus
+
+### XP
+* Pair programming => Reflexion by the co-pilot.
+* Planning game => Shared knowledge
+* Refactoring => Reflect on your design and understand how to make flexible.
