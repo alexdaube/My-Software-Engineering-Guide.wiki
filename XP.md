@@ -94,10 +94,4 @@
 * Write tasks...
 * Write Acceptance Test(tests cases) => Input, Tests, Output.
 
-### Problems with TDD
-* Most programmers prefer implementing than test and takes shortcuts in testing
-* Some tests are hard to conceive
-* Hard to evaluate the entirety of tests needed
-
-
 
