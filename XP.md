@@ -31,6 +31,9 @@
 * Constantly communicate with the client
 
 ## Client's view
+
+![XP circle](https://raw.githubusercontent.com/alexdaube/My-Software-Engineering-Guide/master/Agility/XP/img/circles.jpg)
+
 ### The team
 * Sit Together in an open space
 * On-site customer
