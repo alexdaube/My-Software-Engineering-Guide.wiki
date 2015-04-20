@@ -19,3 +19,12 @@
 * Maintenir la simplicité est difficile(beaucoup de travail)
 * Résistance aux changements(dans les grosses entreprises)
 * Absence de doc ralenti le travail (spécifications...)
+
+## XP
+
+### Quoi?
+* Le client définit les caractéristiques de l’application
+* L'équipe = Développeurs +  client
+* Cycles de feedback (client -> Programmeur)
+* Prescriptive au niveau de 10 minutes
+* Conception émergente
