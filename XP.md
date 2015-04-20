@@ -1,5 +1,7 @@
 # Extreme Programming
 
+![Feedback loop](https://raw.githubusercontent.com/alexdaube/My-Software-Engineering-Guide/master/Agility/XP/img/extreme2.gif)
+
 ### Values
 * Communication
 * Simplicity
@@ -97,6 +99,5 @@
 * Some tests are hard to conceive
 * Hard to evaluate the entirety of tests needed
 
-![Feedback loop](https://raw.githubusercontent.com/alexdaube/My-Software-Engineering-Guide/master/Agility/XP/img/extreme2.gif)
 
 
