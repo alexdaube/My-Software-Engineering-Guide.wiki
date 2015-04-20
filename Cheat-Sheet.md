@@ -28,3 +28,23 @@
 * Cycles de feedback (client -> Programmeur)
 * Prescriptive au niveau de 10 minutes
 * Conception émergente
+
+
+## SCRUM
+
+### Forces
+* Dev rapide et économique
+* Itératif et incrémental
+* Requis évolutifs
+* Implication du client/utilisateur
+* Simplicité du processus
+* Livraison fréquentes
+* Plusieurs occasions pour identifier les problèmes et les régler
+ 
+### Faiblesses
+* Difficile pour plus de 12 personnes
+* Scrum master ne doit pas devenir un gestionnaire de projet
+* Communications doivent être constructive et honnête
+* Itérations courte qui mène à négligence des tests
+* Facilité de perdre la perspective globale du projet
+* Qualité n'est pas toujours au rendez-vous
