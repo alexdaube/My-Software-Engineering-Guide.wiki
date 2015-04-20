@@ -82,3 +82,7 @@
 
 ### Simple Design
 * Just enough to implement what is needed. Not more. Push to later decisions that we don't have enough information about 
+
+###Development Cycle
+
+![Dev cycle](https://raw.githubusercontent.com/alexdaube/My-Software-Engineering-Guide/master/Agility/XP/img/Picture5.jpg)
