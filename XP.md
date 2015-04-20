@@ -86,3 +86,17 @@
 ###Development Cycle
 
 ![Dev cycle](https://raw.githubusercontent.com/alexdaube/My-Software-Engineering-Guide/master/Agility/XP/img/Picture5.jpg)
+
+### User Stories
+=> As "_who_", I want "_something_" for a "_reason_"
+* Write tasks...
+* Write Acceptance Test(tests cases) => Input, Tests, Output.
+
+### Problems with TDD
+* Most programmers prefer implementing than test and takes shortcuts in testing
+* Some tests are hard to conceive
+* Hard to evaluate the entirety of tests needed
+
+![Feedback loop](https://raw.githubusercontent.com/alexdaube/My-Software-Engineering-Guide/master/Agility/XP/img/extreme2.gif)
+
+
