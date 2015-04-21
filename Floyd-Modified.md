@@ -1,7 +1,7 @@
 # Floyd Modified
 _This is just like the Floyd-Warshall algorithm, but with a twist that enables us to get the sequence of nodes used in the shortest path solution found_
 
-* **Complexity** => Θ(n3)
+* **Complexity** => Θ(nlogn)
 
 ### For intermediary node of 0 
 * **Condition 1** => predecessor_source_destination = source if (source, destination) is an existing arc
@@ -47,3 +47,6 @@ _This is just like the Floyd-Warshall algorithm, but with a twist that enables u
     return (NEW_VALUED_MATRIX, PREDECESSOR_MATRIX)
 ```
 
+Very nice [tutorial](http://www.redblobgames.com/) from a Stanford professor.
+
+Another cool [tutorial](http://visualgo.net/sssp.html) to visualize it.
