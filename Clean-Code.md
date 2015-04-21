@@ -19,6 +19,3 @@ _The only valid measurement of code quality: WTFs/minute_
 * Code reviews
 * Continuous integration
 * Positive peer pressure
-
-
-
