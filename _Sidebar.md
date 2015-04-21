@@ -29,8 +29,8 @@
 
 <h6>Clean Code</h6>
 <ul>
-<li href="https://github.com/alexdaube/My-Software-Engineering-Guide/wiki/Professional-programmer"><a>The Professional</a></li>
-<li href="https://github.com/alexdaube/My-Software-Engineering-Guide/wiki/Clean-Code"><a>Clean Code</a></li>
+<li><a href="https://github.com/alexdaube/My-Software-Engineering-Guide/wiki/Professional-programmer">The Professional</a></li>
+<li><a href="https://github.com/alexdaube/My-Software-Engineering-Guide/wiki/Clean-Code">Clean Code</a></li>
 </ul>
 
 <h6>Data Structures</h6>
