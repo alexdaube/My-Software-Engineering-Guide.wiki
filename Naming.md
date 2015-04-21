@@ -14,7 +14,7 @@
 * Someone does not understand
 
 ### Rules
-1. Name that reveal what is **intended** => Why it exists?; what is the goal?; how it is used?
+* 1. Name that reveal what is **intended** => Why it exists?; what is the goal?; how it is used?
 ```
 public List<Cell> getFlaggedCells() {
     List<Cell> flaggedCells = new ArrayList<Cell>();
@@ -24,8 +24,8 @@ public List<Cell> getFlaggedCells() {
         return flaggedCells;
 }
 ```
- 2. Prevent misinformation => use proper conventions
- 3. Make significative distinctions between concepts => don't use words that add superfluous noise to it. Names are easily distinguishable.
+* 2. Prevent misinformation => use proper conventions
+* 3. Make significative distinctions between concepts => don't use words that add superfluous noise to it. Names are easily distinguishable.
 ```
 int caracterePreModification = ’a’;
 int caracterePostModification = ’a’;
