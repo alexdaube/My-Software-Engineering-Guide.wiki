@@ -15,8 +15,8 @@
 <li><a href="">Overview--TODO</a></li>
 </ul>
 
-<ul>
 <h6>Solid Principles</h6>
+<ul>
 <li><a href="">DIP--TODO</a></li>
 <li><a href="">SRP--TODO</a></li>
 <li><a href="">OCP--TODO</a></li>
@@ -24,13 +24,12 @@
 <li><a href="">LSP--TODO</a></li>
 </ul>
 
-<ul>
+
 <h6>Design Patterns</h6>
-</ul>
 
 
-<ul>
 <h6>Data Structures</h6>
+<ul>
 <li><a href="https://github.com/alexdaube/My-Software-Engineering-Guide/wiki/Graphs">Graphs</a></li>
 </ul>
 
@@ -39,7 +38,7 @@
 <li><a href="">Overview--TODO</a></li>
 </ul>
 
-<ul>
+
 <h6>Graphs</h6>
 <ul>
 <h6>Transitive closure</h6>
@@ -53,7 +52,6 @@
 <li><a href="https://github.com/alexdaube/My-Software-Engineering-Guide/wiki/Dijkstra">Dijkstra</a></li>
 <li><a href="https://github.com/alexdaube/My-Software-Engineering-Guide/wiki/Bellman-Ford">Bellman-Ford</a></li>
 <li><a href="https://github.com/alexdaube/My-Software-Engineering-Guide/wiki/Topological-sorting">Topological Sorting</a></li>
-</ul>
 </ul>
 
 
