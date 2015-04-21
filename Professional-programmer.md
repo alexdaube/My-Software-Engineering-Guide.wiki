@@ -22,6 +22,16 @@ _Give a damn and is passionate towards software development. Act like a professi
 * Knows that building a solid team takes hard work
 * Share his knowledge with others
 
+### Practice makes Perfect
+* Always keep on learning
+* Read as much code as possible
+* Constantly write code
+* Critic and analyse code
+* Do some retroactions on your code
+* Refactor, refactor, refactor
+* Aim for perfection
+
+
 ## The Reflective Practitioner
 ### Composites of professional knowledge
 * Fundamental knowledge of a discipline
