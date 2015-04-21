@@ -27,6 +27,11 @@
 
 <h6>Design Patterns</h6>
 
+<h6>Clean Code</h6>
+<ul>
+<li href="https://github.com/alexdaube/My-Software-Engineering-Guide/wiki/Professional-programmer">The Professional</li>
+<li href="https://github.com/alexdaube/My-Software-Engineering-Guide/wiki/Clean-Code">Clean Code</li>
+</ul>
 
 <h6>Data Structures</h6>
 <ul>
