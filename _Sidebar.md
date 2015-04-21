@@ -31,7 +31,7 @@
 <ul>
 <li><a href="https://github.com/alexdaube/My-Software-Engineering-Guide/wiki/Professional-programmer">The Professional</a></li>
 <li><a href="https://github.com/alexdaube/My-Software-Engineering-Guide/wiki/Clean-Code">Clean Code</a></li>
-<li><a href="https://github.com/alexdaube/My-Software-Engineering-Guide/wiki/Naming">Clean Code</a></li>
+<li><a href="https://github.com/alexdaube/My-Software-Engineering-Guide/wiki/Naming">Naming</a></li>
 </ul>
 
 <h6>Data Structures</h6>
