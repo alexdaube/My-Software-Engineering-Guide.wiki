@@ -36,6 +36,7 @@
 <li><a href="https://github.com/alexdaube/My-Software-Engineering-Guide/wiki/Comments">Comments</a></li>
 <li><a href="https://github.com/alexdaube/My-Software-Engineering-Guide/wiki/Formatting">Formatting</a></li>
 <li><a href="https://github.com/alexdaube/My-Software-Engineering-Guide/wiki/Error-Handling">Error Handling</a></li>
+<li><a href="https://github.com/alexdaube/My-Software-Engineering-Guide/wiki/Class-Structure">Class Structure</a></li>
 </ul>
 
 <h6>Data Structures</h6>
