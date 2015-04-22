@@ -27,5 +27,5 @@ Each acceptation criteria is translated to at least on test case
 * No Markup (Css, HTML)
 * Test cases should not need to change if the internal code is changed
 
-Used in the [https://github.com/alexdaube/My-Software-Engineering-Guide/wiki/ATDD](ATDD)
+Used in the [ATDD](https://github.com/alexdaube/My-Software-Engineering-Guide/wiki/ATDD)
 
