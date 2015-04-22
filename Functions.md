@@ -34,3 +34,44 @@ private calculerRrq(double cumulatif) {
 ### One level of abstraction per function
 * Code should be readable in a descending manner. One abstraction level at a time.
  
+### Avoid multiple branching(switch cases)
+* Change the architecture instead. Factory, Polymorphism, tell don't ask, etc...
+
+### Don't use arguments to return
+* The less arguments, the better
+
+### Prefer calling methods than arguments in the constructor
+* watch out for inconsistency in how you create your objects.
+
+### Don't use flag arguments(boolean/condition)
+* Usually means the function will do more than one thing
+
+### Limit the number of arguments
+* Render tests more difficult to write
+
+### Prevent side effects
+* No surprise
+* If a method changes the state of the object. Should be evident.
+
+### Action or response
+* A function either execute an action or responds to a question, but not both
+* In Object Oriented, it should be an action most of time. Tell don't ask... 
+
+### Never duplicate code
+* Especially if there is not unit tests
+* Don't have bugs emerged from copied and pasted code
+
+### Dry principle
+* Don't repeat yourself
+* 1 modification should not have an impact on what is not logically linked
+* Every piece of knowledge must have a single, unambiguous, authoritative representation within a system
+
+### OAOO Principles
+* Once And Only Once
+* Reuse to eliminate duplication
+* A design goal of eliminating duplicated declarations of behavior, typically by merging them or replacing multiple similar implementations with a unifying abstraction. Each and every declaration of behavior should appear OnceAndOnlyOnce. One of the main goals (if not the main goal) when ReFactoring code. Conceptually analogous to normalization in the
+RelationalModel
+
+
+
+
