@@ -15,3 +15,10 @@ _Make your code breath_
   * Local variables => As near as possible to their use
   * Member variables => Grouped at top of the class
   * Methods with dependencies => Natural calling order, unless there is conceptual affinity...
+
+## Horizontal Formatting
+_Be uniform above all_
+* Spaces in the right areas
+* Spaces are for separation, distinction
+* Alignment
+* Indentation
