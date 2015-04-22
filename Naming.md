@@ -30,4 +30,12 @@ public List<Cell> getFlaggedCells() {
 int caracterePreModification = ’a’;
 int caracterePostModification = ’a’;
 ```
- 
+* 4. Pronounceable names => Easy mental representation, easier communication.
+```
+class Customer {
+    private Date modificationTimestamp;
+    private final String recordId = "102";
+}
+```
+* 5. Searchable names => No magic numbers, use constants instead. No abbreviations, unless they are part of the business model. Use long enough names.
+* 6. No cryptic prefixes => Uniformity
