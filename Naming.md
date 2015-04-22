@@ -38,4 +38,19 @@ class Customer {
 }
 ```
 * 5. Searchable names => No magic numbers, use constants instead. No abbreviations, unless they are part of the business model. Use long enough names.
-* 6. No cryptic prefixes => Uniformity
+* 6. No cryptic prefixes => Uniformity not matter the language.
+* 7. Explicit names => No mental associations, don't show off, no traduction should be needed.
+* 8.Verbs or nouns => classes = nouns, instances = nouns, variables = nouns, constants = uppercase nounds, methods = verbs
+* 9. Don't try to be funny
+* 10. 1 word equals 1 concept
+* 11. Don't use the same word for 2 things
+* 12. Use significative words from the domain
+* 13. Add a significative context
+* 14. Add context only if necessary
+
+### To resume
+* Name must be quickly comprehensible
+* Name must be clean and precise
+* Name must not lead to confusion
+* Name must have an evolution with what it represents
+* Name must be concise 
