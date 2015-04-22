@@ -27,3 +27,10 @@ private calculerRrq(double cumulatif) {
     return cumulatif * getTauxRrq();
 }
 ```
+
+### Should only do 1 thing
+* Shouldn't never be any _and_ in the name of the function
+
+### One level of abstraction per function
+* Code should be readable in a descending manner. One abstraction level at a time.
+ 
