@@ -7,7 +7,7 @@
 <li><a href="https://github.com/alexdaube/My-Software-Engineering-Guide/wiki/ATDD">ATDD</a></li>
 <li><a href="">Integration--TODO</a></li>
 <li><a href="">E2E--TODO</a></li>
-<li><a href="">Continuous Integration--TODO</a></li>
+<li><a href="https://github.com/alexdaube/My-Software-Engineering-Guide/wiki/CI">Continuous Integration</a></li>
 <li><a href="">Continuous Delivery--TODO</a></li>
 </ul>
 
