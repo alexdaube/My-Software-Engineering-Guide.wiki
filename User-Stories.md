@@ -10,5 +10,7 @@ _ To Specify the client's needs_
 * To determine what is done
 * They drive the development 
 
-_ An acceptation test is the specification of one or many criteria of acceptance for a functionality or a behaviour desired_
+_An acceptation test is the specification of one or many criteria of acceptance for a functionality or a behaviour desired_
+
+Next [BDD](https://github.com/alexdaube/My-Software-Engineering-Guide/wiki/BDD)
 
