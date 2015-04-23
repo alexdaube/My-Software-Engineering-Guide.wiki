@@ -45,6 +45,7 @@
 <ul>
 <li><a href="https://github.com/alexdaube/My-Software-Engineering-Guide/wiki/Graphs">Graphs</a></li>
 <li><a href="https://github.com/alexdaube/My-Software-Engineering-Guide/wiki/Trees">Trees</a></li>
+<li><a href="https://github.com/alexdaube/My-Software-Engineering-Guide/wiki/Heap">Heap</a></li>
 </ul>
 
 <h6>Algorithms</h6>
