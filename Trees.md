@@ -58,3 +58,30 @@
   * Node value is always bigger than or equal to the value of its children(Max Heap)
 _see [Heap](https://github.com/alexdaube/My-Software-Engineering-Guide/wiki/Heap) for prioritize implementation_
 
+## Binary Search Tree
+* Use to implement dictionaries => Efficient for Insertions, Suppressions, Finding
+* Keep elements in order with symmetric traversal
+* The 3 basic operations have a complexity of O(logN)
+
+### By Chaining
+* Keeps a pointer of both children
+* **Advantages** => 
+  * Size of the tree is dynamic
+  * Easy to operate on pointers
+* **Disadvantage** =>
+  * Keep an eye on double references and memory leaks
+  * Tree traversal goes from root to leafs only. Can go the other way with recursion
+
+* With AVL, equilibrium must be maintained... It must be rebalanced if it ain't so
+* **AVL complexities** =>
+  * Leaf insertion => O(1)
+  * Balancing verification => O(1)
+  * Update height of a node => O(1)
+  * Balancing(zigZag) => O(1)
+  * Find insertion point => O(log n)
+  * Be at the critical node for balancing => O(log n)
+  * Node insertion => O(log n)
+  * Node Removing => O(log n)
+  * Finding Node => O(log n)
+
+
