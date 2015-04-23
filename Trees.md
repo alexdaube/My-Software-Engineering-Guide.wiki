@@ -39,8 +39,16 @@
 * Leafs are operands(variables or constants) and internal nodes are operators. A calculation can be reconnected with In-order traversal
 
 ## Implementations
-
 * 2 major implementations => In a table and by chaining
 
 ### Binary Tree Table
+* Index starts at 1 with the root
+* Contains up to 2^h nodes
+* **Advantages** =>
+  * Simple to visit children
+  * No memory to store pointers
+  * Memory to insert a node is already available
+* **Disadvantage** =>
+  * Memory wasted for holes
+  * Re-allocation is higher if node is outside the boundaries of the existing table
 ![Binary Tree Table](https://raw.githubusercontent.com/alexdaube/My-Software-Engineering-Guide/master/Data-Structures/img/binary-tree-table.gif)
