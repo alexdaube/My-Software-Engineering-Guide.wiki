@@ -52,3 +52,6 @@
   * Memory wasted for holes
   * Re-allocation is higher if node is outside the boundaries of the existing table
 ![Binary Tree Table](https://raw.githubusercontent.com/alexdaube/My-Software-Engineering-Guide/master/Data-Structures/img/binary-tree-table.gif)
+
+_see [Heap](https://github.com/alexdaube/My-Software-Engineering-Guide/wiki/Heap) for prioritize implementation_
+
