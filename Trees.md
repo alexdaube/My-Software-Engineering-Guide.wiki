@@ -30,4 +30,17 @@
 * Self Balancing Binary Search Tree(AVL) => For each node, the difference between height of the its right sub-tree and its left sub-tree is equal or less than 1. Searching in O(Logn)
 * N-ary tree => A tree of degree N
 
+### Tree Traversal
+* **Pre-order** => Priority is to the parent. Children comes after.
+* **Post-order** => Priority to the children. Parent(root) comes after
+* **In-order(symmetric)** => Left child, root, right child... Gives us elements in order from smallest to biggest
 
+### Expression Tree
+* Leafs are operands(variables or constants) and internal nodes are operators. A calculation can be reconnected with In-order traversal
+
+## Implementations
+
+* 2 major implementations => In a table and by chaining
+
+### Binary Tree Table
+![Binary Tree Table](https://raw.githubusercontent.com/alexdaube/My-Software-Engineering-Guide/master/Data-Structures/img/binary-tree-table.gif)
