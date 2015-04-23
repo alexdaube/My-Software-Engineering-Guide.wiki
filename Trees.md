@@ -1,1 +1,32 @@
 # Trees
+
+### What?
+* An oriented acyclic and weakly connected graph that starts with a root and only has one path to reach another node
+* **Recursive** Definition => A tree is a root node pointing to trees, which themselves point to other trees
+* Each node contains unique information
+
+![Tree Structure](https://raw.githubusercontent.com/alexdaube/My-Software-Engineering-Guide/master/Data-Structures/img/tree.gif)
+
+### Terminology
+* **Parent** => Node Immediately predecessor of another
+* **Child** => Node Immediately successor of another
+* **Root** => Node that has no parent
+* **Leaf** => Node that has no child
+* **Ancestor(s)** => All nodes that are predecessors to a node up to the root
+* **Descendant(s)** => All nodes that are successors to a node up to its accessible leafs
+* **Height of a node** => Length of longest path to reach a leaf from a node
+* **Height of the tree** => Height of the root node
+* **Node depth** => Length of a path from the root to the node
+* **Node degree** => Number of children a node has
+* **Sub-tree** => Tree composed from a bigger tree...
+
+### Types
+* Degenerate tree => A simply linked list is a tree of degree 1
+* Binary Tree => Of degree 2
+* Binary Search Tree => All keys must be different at all time. The left sub-tree of a node must contain strictly lower values and the right sub-tree of a node must contain strictly higher values
+
+![Binary search tree](https://raw.githubusercontent.com/alexdaube/My-Software-Engineering-Guide/master/Data-Structures/img/binary_search_tree.svg.png)
+
+* N-ary tree => A tree of degree N
+
+
