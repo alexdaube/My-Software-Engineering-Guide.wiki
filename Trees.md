@@ -27,6 +27,7 @@
 
 ![Binary search tree](https://raw.githubusercontent.com/alexdaube/My-Software-Engineering-Guide/master/Data-Structures/img/binary_search_tree.svg.png)
 
+* Self Balancing Binary Search Tree(AVL) => For each node, the difference between height of the its right sub-tree and its left sub-tree is equal or less than 1. Searching in O(Logn)
 * N-ary tree => A tree of degree N
 
 
