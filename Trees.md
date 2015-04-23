@@ -53,5 +53,8 @@
   * Re-allocation is higher if node is outside the boundaries of the existing table
 ![Binary Tree Table](https://raw.githubusercontent.com/alexdaube/My-Software-Engineering-Guide/master/Data-Structures/img/binary-tree-table.gif)
 
+* Tree is a heap => 
+  * When Binary Tree is complete except maybe the last level where the missing nodes are to the right.
+  * Node value is always bigger than or equal to the value of its children(Max Heap)
 _see [Heap](https://github.com/alexdaube/My-Software-Engineering-Guide/wiki/Heap) for prioritize implementation_
 
